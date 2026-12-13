@@ -13,7 +13,7 @@ please int if we have similar interests!! i am very awkward at
  <img class="one" src="https://file.garden/ZhGfr3tGggibKDqL/9b9fa63f.gif" width="120" height="120"><br>
 </p>
   <p align="center">
-i would prefer not to interact with people under 15 or over 20,
+i would prefer not to interact with people under 16 or over 21,
 <br> and i do NOT want to interact with darkshippers or ex friends. 
    <p align="center">
 not a dni necessarily, but if you use an asian name and you
